@@ -1,0 +1,9 @@
+{
+  "name": "포장용 계산기",
+  "short_name": "포장계산기",
+  "description": "포장팀 생산 및 감량 분석용 자동 계산 프로그램",
+  "theme_color": "#4f46e5",
+  "background_color": "#f8fafc",
+  "display": "standalone",
+  "requestFramePermissions": []
+}
